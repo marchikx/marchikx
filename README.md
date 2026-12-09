@@ -2,9 +2,9 @@
 
 I fix systems that lose money when webhooks, payments, or LLM calls fail.  
 **Proof:** [open the live demo and press button 1](https://marchikx.github.io/ops-hq-demo/).  
-**Hire:** [tell me what broke yesterday](https://github.com/marchikx/marchikx/issues/new?template=hire.md) — reply ≤24h (Spain).
+**Hire:** [tell me what broke yesterday](https://github.com/marchikx/marchikx/issues/new?template=hire.md) — reply ≤24h (Málaga, Spain).
 
-Product (not a client list): [Perfex ↔ n8n bridge on Gumroad](https://soluradev.gumroad.com/l/perfex-n8n-bridge).
+Product: [Perfex ↔ n8n bridge on Gumroad](https://soluradev.gumroad.com/l/perfex-n8n-bridge).
 
 ### 5-minute path for hirers
 

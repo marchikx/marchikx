@@ -8,4 +8,4 @@ No account required for steps 1–3.
 4. **Verify (optional)** — clone that repo, run `make verify` / `npm run verify`, expect exit 0.  
 5. **Talk** — https://github.com/marchikx/marchikx/issues/new?template=hire.md — one sentence: what broke yesterday.
 
-If after step 2 you still don’t know what I do, the portfolio failed — tell me in the issue.
+If after step 2 you still don’t know what I do, tell me in the issue.

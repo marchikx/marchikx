@@ -1,8 +1,7 @@
 ---
-name: Hire / paid test
+name: Work request / paid test
 about: One sentence — what broke yesterday. I reply within 24h.
-title: "[Hire] "
-labels: hire
+title: "[Work] "
 assignees: marchikx
 ---
 
@@ -27,4 +26,4 @@ assignees: marchikx
 Within **24 hours** (Europe/Madrid business days) with either a short estimate or three ready checks for a **1-day paid test**.  
 Do not paste secrets here — share after I reply.
 
-Product link (separate from hiring): [Perfex ↔ n8n on Gumroad](https://soluradev.gumroad.com/l/perfex-n8n-bridge).
+Product link (separate from this request): [Perfex ↔ n8n on Gumroad](https://soluradev.gumroad.com/l/perfex-n8n-bridge).

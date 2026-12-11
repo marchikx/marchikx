@@ -33,7 +33,7 @@ One failure per note: what breaks, a test that reproduces it, the fix, and what 
 | Perfex CRM → n8n without dropped events | [perfex-n8n-bridge](https://github.com/marchikx/perfex-n8n-bridge) ([packaged on Gumroad](https://soluradev.gumroad.com/l/perfex-n8n-bridge)) |
 | All three libraries in one browser page | [ops-hq-demo](https://github.com/marchikx/ops-hq-demo) |
 
-Each TypeScript repo above runs `npm ci && npm run verify` (typecheck and tests, exit 0, same command in CI). n8n-workflow-pack runs `node test/run.mjs` against a real n8n. MIT.
+webhook-relay, stripe-payments-ledger, llm-guardrails, n8n-crm-control-plane, nextjs-security-kit and ops-hq-demo each run `npm ci && npm run verify` (typecheck, then tests; the same command runs in CI). n8n-workflow-pack runs `node test/run.mjs` against a real n8n. MIT.
 
 <details>
 <summary>Other public repos</summary>
